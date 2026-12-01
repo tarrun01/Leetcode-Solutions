@@ -7,6 +7,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/tarrun01/Leetcode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1051-height-checker](https://github.com/tarrun01/Leetcode-Solutions/tree/master/1051-height-checker) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/tarrun01/Leetcode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [2073-time-needed-to-buy-tickets](https://github.com/tarrun01/Leetcode-Solutions/tree/master/2073-time-needed-to-buy-tickets) |
 | [3364-minimum-positive-sum-subarray](https://github.com/tarrun01/Leetcode-Solutions/tree/master/3364-minimum-positive-sum-subarray) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/tarrun01/Leetcode-Solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Two Pointers
@@ -43,6 +44,7 @@
 ## Simulation
 |  |
 | ------- |
+| [2073-time-needed-to-buy-tickets](https://github.com/tarrun01/Leetcode-Solutions/tree/master/2073-time-needed-to-buy-tickets) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/tarrun01/Leetcode-Solutions/tree/master/2181-merge-nodes-in-between-zeros) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/tarrun01/Leetcode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Sorting
@@ -100,4 +102,8 @@
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/tarrun01/Leetcode-Solutions/tree/master/0101-symmetric-tree) |
+## Queue
+|  |
+| ------- |
+| [2073-time-needed-to-buy-tickets](https://github.com/tarrun01/Leetcode-Solutions/tree/master/2073-time-needed-to-buy-tickets) |
 <!---LeetCode Topics End-->
