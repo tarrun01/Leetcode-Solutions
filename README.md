@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0059-spiral-matrix-ii](https://github.com/tarrun01/Leetcode-Solutions/tree/master/0059-spiral-matrix-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/tarrun01/Leetcode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1051-height-checker](https://github.com/tarrun01/Leetcode-Solutions/tree/master/1051-height-checker) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/tarrun01/Leetcode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -44,6 +45,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0059-spiral-matrix-ii](https://github.com/tarrun01/Leetcode-Solutions/tree/master/0059-spiral-matrix-ii) |
 | [2073-time-needed-to-buy-tickets](https://github.com/tarrun01/Leetcode-Solutions/tree/master/2073-time-needed-to-buy-tickets) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/tarrun01/Leetcode-Solutions/tree/master/2181-merge-nodes-in-between-zeros) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/tarrun01/Leetcode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -106,4 +108,8 @@
 |  |
 | ------- |
 | [2073-time-needed-to-buy-tickets](https://github.com/tarrun01/Leetcode-Solutions/tree/master/2073-time-needed-to-buy-tickets) |
+## Matrix
+|  |
+| ------- |
+| [0059-spiral-matrix-ii](https://github.com/tarrun01/Leetcode-Solutions/tree/master/0059-spiral-matrix-ii) |
 <!---LeetCode Topics End-->
